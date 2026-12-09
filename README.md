@@ -21,6 +21,7 @@ I build interactive maps and data visualizations, mostly with Leaflet.js and D3.
 ## Projects
 - [Latin America & Caribbean Map](https://inventory50.github.io/americas-map/): clickable country profiles for 51 countries and territories
 - [U.S. Military Footprint](https://inventory50.github.io/us_military_footprint/): interactive map of U.S. installations worldwide
+- [Portfolio Site](https://github.com/InvenTory50/portfolio-site): my personal photography portfolio website (in progress)
 
 ## Currently learning
 - Git and GitHub
